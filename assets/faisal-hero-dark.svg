@@ -1,0 +1,100 @@
+<svg width="1600" height="560" viewBox="0 0 1600 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="60" y1="20" x2="1540" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071018"/>
+      <stop offset="0.55" stop-color="#0A0D16"/>
+      <stop offset="1" stop-color="#110B1B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="190" y1="100" x2="1380" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#43E7D2"/>
+      <stop offset="0.52" stop-color="#6BA7FF"/>
+      <stop offset="1" stop-color="#B57CFF"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="1090" y1="95" x2="1470" y2="455" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111B27" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#151020" stop-opacity="0.82"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1390 60) rotate(132) scale(490 390)">
+      <stop stop-color="#7B61FF" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#7B61FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 500) rotate(-45) scale(500 360)">
+      <stop stop-color="#26D8C6" stop-opacity="0.17"/>
+      <stop offset="1" stop-color="#26D8C6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#8CA4B7" stroke-opacity="0.075" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="20" stdDeviation="32" flood-color="#000000" flood-opacity="0.36"/>
+    </filter>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip">
+      <rect x="12" y="12" width="1576" height="536" rx="30"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect x="12" y="12" width="1576" height="536" rx="30" fill="url(#bg)"/>
+    <rect x="12" y="12" width="1576" height="536" rx="30" fill="url(#grid)"/>
+    <rect x="12" y="12" width="1576" height="536" rx="30" fill="url(#glowA)"/>
+    <rect x="12" y="12" width="1576" height="536" rx="30" fill="url(#glowB)"/>
+
+    <path d="M1060 34C1197 75 1248 178 1287 284C1327 390 1416 476 1572 503" stroke="url(#accent)" stroke-opacity="0.16" stroke-width="1.5"/>
+    <path d="M1117 15C1214 100 1219 194 1250 292C1285 400 1385 494 1537 547" stroke="url(#accent)" stroke-opacity="0.1" stroke-width="1"/>
+    <circle cx="1344" cy="278" r="184" stroke="#78B8FF" stroke-opacity="0.09"/>
+    <circle cx="1344" cy="278" r="127" stroke="#8D7CFF" stroke-opacity="0.12"/>
+    <circle cx="1344" cy="278" r="71" stroke="#40E0CE" stroke-opacity="0.14"/>
+
+    <g opacity="0.72">
+      <circle cx="94" cy="82" r="4" fill="#43E7D2"/>
+      <circle cx="112" cy="82" r="4" fill="#6BA7FF"/>
+      <circle cx="130" cy="82" r="4" fill="#B57CFF"/>
+    </g>
+
+    <g font-family="Inter, Segoe UI, Arial, sans-serif">
+      <text x="90" y="132" fill="#91A7B7" font-size="18" font-weight="650" letter-spacing="4.4">FOUNDER  /  PRODUCT  /  AI SYSTEMS</text>
+      <text x="86" y="247" fill="#F5FAFF" font-size="112" font-weight="800" letter-spacing="-3.6">FAISAL</text>
+      <rect x="92" y="271" width="78" height="6" rx="3" fill="url(#accent)"/>
+      <text x="90" y="332" fill="#F4F8FC" font-size="37" font-weight="720" letter-spacing="-0.8">MY WORK STARTS WHERE THE PROMPT ENDS.</text>
+      <text x="90" y="380" fill="#AAB8C6" font-size="22" font-weight="450">Building Arabic-first AI systems that understand, coordinate, and deliver.</text>
+      <text x="90" y="480" fill="#718494" font-size="16" font-weight="650" letter-spacing="3.1">NUQTA TECHNOLOGIES  //  MIBYAN  //  MUSCAT, OMAN</text>
+    </g>
+
+    <g>
+      <rect x="1090" y="86" width="410" height="388" rx="24" fill="url(#panel)" stroke="#B8C8D6" stroke-opacity="0.15"/>
+      <rect x="1116" y="112" width="358" height="44" rx="12" fill="#0B121B" fill-opacity="0.7" stroke="#91A7B7" stroke-opacity="0.12"/>
+      <circle cx="1141" cy="134" r="5" fill="#43E7D2" filter="url(#softGlow)"/>
+      <text x="1157" y="140" fill="#DCE8F1" font-size="15" font-weight="700" letter-spacing="2.7" font-family="Inter, Segoe UI, Arial, sans-serif">SYSTEM STATUS</text>
+
+      <text x="1121" y="199" fill="#6F8799" font-size="13" font-weight="700" letter-spacing="2.1" font-family="Inter, Segoe UI, Arial, sans-serif">MISSION</text>
+      <text x="1121" y="227" fill="#F0F7FB" font-size="20" font-weight="700" font-family="Inter, Segoe UI, Arial, sans-serif">BUILD AI THAT DOES THE WORK</text>
+      <line x1="1120" y1="252" x2="1470" y2="252" stroke="#9CB0C0" stroke-opacity="0.13"/>
+
+      <text x="1121" y="289" fill="#6F8799" font-size="13" font-weight="700" letter-spacing="2.1" font-family="Inter, Segoe UI, Arial, sans-serif">BUILDING</text>
+      <text x="1121" y="317" fill="#F0F7FB" font-size="20" font-weight="700" font-family="Inter, Segoe UI, Arial, sans-serif">MIBYAN</text>
+      <line x1="1120" y1="342" x2="1470" y2="342" stroke="#9CB0C0" stroke-opacity="0.13"/>
+
+      <text x="1121" y="379" fill="#6F8799" font-size="13" font-weight="700" letter-spacing="2.1" font-family="Inter, Segoe UI, Arial, sans-serif">MODE</text>
+      <text x="1121" y="407" fill="#F0F7FB" font-size="20" font-weight="700" font-family="Inter, Segoe UI, Arial, sans-serif">SHIP  &gt;  TALK</text>
+
+      <g transform="translate(1412 389)">
+        <circle cx="0" cy="0" r="34" stroke="#43E7D2" stroke-opacity="0.18"/>
+        <circle cx="0" cy="0" r="22" stroke="#6BA7FF" stroke-opacity="0.28"/>
+        <circle cx="0" cy="0" r="7" fill="url(#accent)"/>
+      </g>
+    </g>
+
+    <g opacity="0.5">
+      <path d="M995 116H1028V149" stroke="#43E7D2" stroke-width="1.4"/>
+      <circle cx="995" cy="116" r="4" fill="#43E7D2"/>
+      <path d="M1028 149V395H1058" stroke="#6BA7FF" stroke-opacity="0.52" stroke-width="1.2"/>
+      <circle cx="1058" cy="395" r="4" fill="#6BA7FF"/>
+    </g>
+  </g>
+
+  <rect x="12.75" y="12.75" width="1574.5" height="534.5" rx="29.25" stroke="#C9D8E4" stroke-opacity="0.16" stroke-width="1.5"/>
+</svg>
