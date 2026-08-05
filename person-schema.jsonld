@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://anqoudi.com/#person",
+  "name": "Faisal Al Anqoudi",
+  "alternateName": [
+    "فيصل العنقودي",
+    "Faisal Al-Anqoudi"
+  ],
+  "url": "https://anqoudi.com",
+  "description": "Omani AI product builder and Co-Founder and CEO of Nuqta Technologies, building Arabic-first agentic AI, enterprise automation, secure software products, and open-model infrastructure from Muscat, Oman.",
+  "jobTitle": "AI Product Builder; Co-Founder and CEO",
+  "nationality": {
+    "@type": "Country",
+    "name": "Oman"
+  },
+  "homeLocation": {
+    "@type": "City",
+    "name": "Muscat",
+    "containedInPlace": {
+      "@type": "Country",
+      "name": "Oman"
+    }
+  },
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Nuqta Technologies",
+    "url": "https://nuqtai.com"
+  },
+  "knowsAbout": [
+    "Arabic artificial intelligence",
+    "Agentic AI",
+    "Multi-agent systems",
+    "Enterprise AI automation",
+    "Open-source LLM serving",
+    "vLLM",
+    "GPU inference",
+    "Cybersecurity",
+    "AI product engineering"
+  ],
+  "sameAs": [
+    "https://github.com/alanqoudif"
+  ]
+}

@@ -1,0 +1,56 @@
+<svg width="1600" height="500" viewBox="0 0 1600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080E15"/>
+      <stop offset="1" stop-color="#11111D"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="180" y1="0" x2="1420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#43E7D2"/>
+      <stop offset="0.5" stop-color="#6BA7FF"/>
+      <stop offset="1" stop-color="#B57CFF"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#93AABD" stroke-opacity="0.06"/>
+    </pattern>
+    <clipPath id="clip"><rect x="10" y="10" width="1580" height="480" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect x="10" y="10" width="1580" height="480" rx="28" fill="url(#bg)"/>
+    <rect x="10" y="10" width="1580" height="480" rx="28" fill="url(#grid)"/>
+
+    <text x="76" y="79" fill="#F1F7FA" font-size="28" font-weight="800" letter-spacing="-0.4" font-family="Inter, Segoe UI, Arial, sans-serif">THE EXECUTION LAYER</text>
+    <text x="76" y="111" fill="#8EA2B1" font-size="16" font-weight="540" font-family="Inter, Segoe UI, Arial, sans-serif">A practical architecture for AI systems that move beyond conversation and produce accountable outcomes.</text>
+    <rect x="76" y="136" width="1448" height="1" fill="#93AABD" opacity="0.12"/>
+
+    <path d="M238 248H280" stroke="#43E7D2" stroke-opacity="0.52" stroke-width="2" stroke-dasharray="5 8"/><circle r="4.5" fill="#43E7D2">
+          <animateMotion dur="3.40s" begin="0.00s" repeatCount="indefinite" path="M238 248H280"/>
+          <animate attributeName="opacity" values="0;1;1;0" dur="3.40s" begin="0.00s" repeatCount="indefinite"/>
+        </circle><path d="M442 248H484" stroke="#6BA7FF" stroke-opacity="0.52" stroke-width="2" stroke-dasharray="5 8"/><circle r="4.5" fill="#6BA7FF">
+          <animateMotion dur="3.75s" begin="-0.45s" repeatCount="indefinite" path="M442 248H484"/>
+          <animate attributeName="opacity" values="0;1;1;0" dur="3.75s" begin="-0.45s" repeatCount="indefinite"/>
+        </circle><path d="M646 248H688" stroke="#B57CFF" stroke-opacity="0.52" stroke-width="2" stroke-dasharray="5 8"/><circle r="4.5" fill="#B57CFF">
+          <animateMotion dur="4.10s" begin="-0.90s" repeatCount="indefinite" path="M646 248H688"/>
+          <animate attributeName="opacity" values="0;1;1;0" dur="4.10s" begin="-0.90s" repeatCount="indefinite"/>
+        </circle><path d="M890 248H932" stroke="#FFB86B" stroke-opacity="0.52" stroke-width="2" stroke-dasharray="5 8"/><circle r="4.5" fill="#FFB86B">
+          <animateMotion dur="4.45s" begin="-1.35s" repeatCount="indefinite" path="M890 248H932"/>
+          <animate attributeName="opacity" values="0;1;1;0" dur="4.45s" begin="-1.35s" repeatCount="indefinite"/>
+        </circle><path d="M1110 248H1152" stroke="#6BA7FF" stroke-opacity="0.52" stroke-width="2" stroke-dasharray="5 8"/><circle r="4.5" fill="#6BA7FF">
+          <animateMotion dur="4.80s" begin="-1.80s" repeatCount="indefinite" path="M1110 248H1152"/>
+          <animate attributeName="opacity" values="0;1;1;0" dur="4.80s" begin="-1.80s" repeatCount="indefinite"/>
+        </circle><path d="M1330 248H1372" stroke="#B57CFF" stroke-opacity="0.52" stroke-width="2" stroke-dasharray="5 8"/><circle r="4.5" fill="#B57CFF">
+          <animateMotion dur="5.15s" begin="-2.25s" repeatCount="indefinite" path="M1330 248H1372"/>
+          <animate attributeName="opacity" values="0;1;1;0" dur="5.15s" begin="-2.25s" repeatCount="indefinite"/>
+        </circle>
+    <rect x="76" y="205" width="162" height="86" rx="18" fill="#0D1721" stroke="#43E7D2" stroke-opacity="0.34"/><rect x="94" y="222" width="34" height="4" rx="2" fill="#43E7D2"/><text x="94" y="254" fill="#F1F7FA" font-size="15" font-weight="780" letter-spacing="1.4" font-family="Inter, Segoe UI, Arial, sans-serif">CONTEXT</text><text x="94" y="275" fill="#8EA2B1" font-size="13" font-weight="500" font-family="Inter, Segoe UI, Arial, sans-serif">company · user · task</text><rect x="280" y="205" width="162" height="86" rx="18" fill="#0D1721" stroke="#6BA7FF" stroke-opacity="0.34"/><rect x="298" y="222" width="34" height="4" rx="2" fill="#6BA7FF"/><text x="298" y="254" fill="#F1F7FA" font-size="15" font-weight="780" letter-spacing="1.4" font-family="Inter, Segoe UI, Arial, sans-serif">MEMORY</text><text x="298" y="275" fill="#8EA2B1" font-size="13" font-weight="500" font-family="Inter, Segoe UI, Arial, sans-serif">knowledge · history</text><rect x="484" y="205" width="162" height="86" rx="18" fill="#0D1721" stroke="#B57CFF" stroke-opacity="0.34"/><rect x="502" y="222" width="34" height="4" rx="2" fill="#B57CFF"/><text x="502" y="254" fill="#F1F7FA" font-size="15" font-weight="780" letter-spacing="1.4" font-family="Inter, Segoe UI, Arial, sans-serif">PLANNER</text><text x="502" y="275" fill="#8EA2B1" font-size="13" font-weight="500" font-family="Inter, Segoe UI, Arial, sans-serif">reason · decompose</text><rect x="688" y="176" width="202" height="144" rx="18" fill="#11111D" stroke="#FFB86B" stroke-opacity="0.34"/><rect x="706" y="193" width="34" height="4" rx="2" fill="#FFB86B"/><text x="706" y="225" fill="#F1F7FA" font-size="15" font-weight="780" letter-spacing="1.4" font-family="Inter, Segoe UI, Arial, sans-serif">SPECIALIST AGENTS</text><text x="706" y="247" fill="#8EA2B1" font-size="12.5" font-weight="500" font-family="Inter, Segoe UI, Arial, sans-serif">research · code</text><text x="706" y="267" fill="#8EA2B1" font-size="12.5" font-weight="500" font-family="Inter, Segoe UI, Arial, sans-serif">tender · analysis</text><text x="706" y="287" fill="#8EA2B1" font-size="12.5" font-weight="500" font-family="Inter, Segoe UI, Arial, sans-serif">content · operations</text><rect x="932" y="205" width="178" height="86" rx="18" fill="#0D1721" stroke="#6BA7FF" stroke-opacity="0.34"/><rect x="950" y="222" width="34" height="4" rx="2" fill="#6BA7FF"/><text x="950" y="254" fill="#F1F7FA" font-size="15" font-weight="780" letter-spacing="1.4" font-family="Inter, Segoe UI, Arial, sans-serif">TOOLS</text><text x="950" y="275" fill="#8EA2B1" font-size="13" font-weight="500" font-family="Inter, Segoe UI, Arial, sans-serif">browser · APIs · data</text><rect x="1152" y="205" width="178" height="86" rx="18" fill="#0D1721" stroke="#B57CFF" stroke-opacity="0.34"/><rect x="1170" y="222" width="34" height="4" rx="2" fill="#B57CFF"/><text x="1170" y="254" fill="#F1F7FA" font-size="15" font-weight="780" letter-spacing="1.4" font-family="Inter, Segoe UI, Arial, sans-serif">ARTIFACTS</text><text x="1170" y="275" fill="#8EA2B1" font-size="13" font-weight="500" font-family="Inter, Segoe UI, Arial, sans-serif">files · sites · reports</text><rect x="1372" y="205" width="152" height="86" rx="18" fill="#0D1721" stroke="#43E7D2" stroke-opacity="0.34"/><rect x="1390" y="222" width="34" height="4" rx="2" fill="#43E7D2"/><text x="1390" y="254" fill="#F1F7FA" font-size="15" font-weight="780" letter-spacing="1.4" font-family="Inter, Segoe UI, Arial, sans-serif">ACTION</text><text x="1390" y="275" fill="#8EA2B1" font-size="13" font-weight="500" font-family="Inter, Segoe UI, Arial, sans-serif">approval · execution</text>
+
+    <rect x="76" y="363" width="1448" height="74" rx="18" fill="#0D1721" stroke="#93AABD" stroke-opacity="0.15"/>
+    <rect x="98" y="386" width="1404" height="3" rx="1.5" fill="url(#rail)" opacity="0.8"/>
+    <text x="111" y="420" fill="#8EA2B1" font-size="14" font-weight="690" letter-spacing="1.35" font-family="Inter, Segoe UI, Arial, sans-serif">EVALUATIONS</text>
+    <text x="326" y="420" fill="#8EA2B1" font-size="14" font-weight="690" letter-spacing="1.35" font-family="Inter, Segoe UI, Arial, sans-serif">PERMISSIONS</text>
+    <text x="560" y="420" fill="#8EA2B1" font-size="14" font-weight="690" letter-spacing="1.35" font-family="Inter, Segoe UI, Arial, sans-serif">OBSERVABILITY</text>
+    <text x="824" y="420" fill="#8EA2B1" font-size="14" font-weight="690" letter-spacing="1.35" font-family="Inter, Segoe UI, Arial, sans-serif">COST CONTROL</text>
+    <text x="1060" y="420" fill="#8EA2B1" font-size="14" font-weight="690" letter-spacing="1.35" font-family="Inter, Segoe UI, Arial, sans-serif">DATA ISOLATION</text>
+    <text x="1310" y="420" fill="#8EA2B1" font-size="14" font-weight="690" letter-spacing="1.35" font-family="Inter, Segoe UI, Arial, sans-serif">SECURITY</text>
+  </g>
+  <rect x="10.75" y="10.75" width="1578.5" height="478.5" rx="27.25" stroke="#93AABD" stroke-opacity="0.15" stroke-width="1.5"/>
+</svg>

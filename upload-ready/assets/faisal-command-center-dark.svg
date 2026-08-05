@@ -1,0 +1,105 @@
+<svg width="1600" height="560" viewBox="0 0 1600 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="20" x2="1580" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071017"/>
+      <stop offset="0.52" stop-color="#0B0D16"/>
+      <stop offset="1" stop-color="#130B1D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="110" y1="90" x2="1490" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#43E7D2"/>
+      <stop offset="0.50" stop-color="#6BA7FF"/>
+      <stop offset="1" stop-color="#B57CFF"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="1090" y1="90" x2="1500" y2="475" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E1721" stop-opacity="0.97"/>
+      <stop offset="1" stop-color="#131020" stop-opacity="0.93"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1420 80) rotate(135) scale(480 370)">
+      <stop stop-color="#B57CFF" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#B57CFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 530) rotate(-42) scale(520 360)">
+      <stop stop-color="#43E7D2" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#43E7D2" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#C4D2DC" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="28" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="softGlow" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip"><rect x="12" y="12" width="1576" height="536" rx="30"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect x="12" y="12" width="1576" height="536" rx="30" fill="url(#bg)"/>
+    <rect x="12" y="12" width="1576" height="536" rx="30" fill="url(#grid)"/>
+    <rect x="12" y="12" width="1576" height="536" rx="30" fill="url(#glowA)"/>
+    <rect x="12" y="12" width="1576" height="536" rx="30" fill="url(#glowB)"/>
+
+    <g opacity="0.82">
+      <circle cx="88" cy="74" r="4" fill="#43E7D2"/>
+      <circle cx="106" cy="74" r="4" fill="#6BA7FF"/>
+      <circle cx="124" cy="74" r="4" fill="#B57CFF"/>
+    </g>
+
+    <g font-family="Inter, Segoe UI, Arial, sans-serif">
+      <text x="86" y="122" fill="#9FB0BE" font-size="18" font-weight="700" letter-spacing="4.2">OMANI AI PRODUCT BUILDER  /  FOUNDER  /  SYSTEMS</text>
+      <text x="82" y="224" fill="#F6FAFD" font-size="88" font-weight="830" letter-spacing="-3.6">FAISAL AL ANQOUDI</text>
+      <rect x="88" y="247" width="110" height="6" rx="3" fill="url(#accent)"/>
+      <text x="86" y="310" fill="#F6FAFD" font-size="34" font-weight="740" letter-spacing="-0.8">BUILDING AI THAT MOVES FROM CONTEXT TO OUTCOME.</text>
+      <text x="86" y="360" fill="#9FB0BE" font-size="22" font-weight="480">Arabic-first agentic systems · enterprise automation · open-model infrastructure</text>
+      <text x="86" y="472" fill="#6E8393" font-size="16" font-weight="700" letter-spacing="3">NUQTA TECHNOLOGIES  //  MIBYAN  //  MUSCAT, OMAN</text>
+    </g>
+
+    <g opacity="0.55">
+      <path id="signalPath" d="M755 440C850 399 851 304 941 278C1014 257 1042 189 1092 147" stroke="url(#accent)" stroke-width="2" stroke-dasharray="5 12"/>
+      <circle r="6" fill="#43E7D2" filter="url(#softGlow)">
+        <animateMotion dur="5.5s" repeatCount="indefinite" path="M755 440C850 399 851 304 941 278C1014 257 1042 189 1092 147"/>
+        <animate attributeName="opacity" values="0;1;1;0" dur="5.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <g filter="url(#shadow)">
+      <rect x="1090" y="76" width="420" height="408" rx="26" fill="url(#panel)" stroke="#C4D2DC" stroke-opacity="0.16"/>
+      <rect x="1118" y="104" width="364" height="46" rx="13" fill="#0B131C" stroke="#C4D2DC" stroke-opacity="0.12"/>
+      <circle cx="1143" cy="127" r="5" fill="#43E7D2" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="1160" y="133" fill="#F6FAFD" font-size="15" font-weight="740" letter-spacing="2.6" font-family="Inter, Segoe UI, Arial, sans-serif">FOUNDER SYSTEM STATUS</text>
+
+      <text x="1122" y="195" fill="#6E8393" font-size="13" font-weight="760" letter-spacing="2.0" font-family="Inter, Segoe UI, Arial, sans-serif">MISSION</text>
+      <text x="1122" y="224" fill="#F6FAFD" font-size="19" font-weight="730" font-family="Inter, Segoe UI, Arial, sans-serif">TURN AMBIGUITY INTO SYSTEMS</text>
+      <line x1="1122" y1="248" x2="1478" y2="248" stroke="#C4D2DC" stroke-opacity="0.13"/>
+
+      <text x="1122" y="286" fill="#6E8393" font-size="13" font-weight="760" letter-spacing="2.0" font-family="Inter, Segoe UI, Arial, sans-serif">BUILDING</text>
+      <text x="1122" y="315" fill="#F6FAFD" font-size="20" font-weight="760" font-family="Inter, Segoe UI, Arial, sans-serif">MIBYAN  /  AGENTIC AI</text>
+      <line x1="1122" y1="339" x2="1478" y2="339" stroke="#C4D2DC" stroke-opacity="0.13"/>
+
+      <text x="1122" y="377" fill="#6E8393" font-size="13" font-weight="760" letter-spacing="2.0" font-family="Inter, Segoe UI, Arial, sans-serif">OPERATING MODE</text>
+      <text x="1122" y="406" fill="#F6FAFD" font-size="20" font-weight="760" font-family="Inter, Segoe UI, Arial, sans-serif">PROBLEM → PRODUCT → SCALE</text>
+
+      <g transform="translate(1423 409)">
+        <circle cx="0" cy="0" r="39" stroke="#43E7D2" stroke-opacity="0.18"/>
+        <circle cx="0" cy="0" r="27" stroke="#6BA7FF" stroke-opacity="0.28"/>
+        <circle cx="0" cy="0" r="12" stroke="#B57CFF" stroke-opacity="0.42"/>
+        <circle cx="0" cy="0" r="6" fill="url(#accent)">
+          <animate attributeName="r" values="5;8;5" dur="2.8s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+    </g>
+
+    <g opacity="0.45">
+      <path d="M1004 118H1042V155" stroke="#43E7D2" stroke-width="1.5"/>
+      <circle cx="1004" cy="118" r="4" fill="#43E7D2"/>
+      <path d="M1042 155V404H1070" stroke="#6BA7FF" stroke-width="1.2"/>
+      <circle cx="1070" cy="404" r="4" fill="#6BA7FF"/>
+    </g>
+  </g>
+
+  <rect x="12.75" y="12.75" width="1574.5" height="534.5" rx="29.25" stroke="#C4D2DC" stroke-opacity="0.16" stroke-width="1.5"/>
+</svg>
