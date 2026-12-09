@@ -147,3 +147,16 @@ Do not fill the profile with trophy cards, streak counters, contribution snakes,
 - Confirm the exact title and company naming.
 - Confirm the pinned repository order.
 - Search the exact name and target phrases again after indexing.
+
+## Pinned repositories
+
+Pin these six, in this order (profile → Customize your pins):
+
+1. macdoctor
+2. SkillRewind
+3. Adi
+4. Omani-Legal-AI-Assistant
+5. ExamMode
+6. SmartMap
+
+Each has a matching social preview in `social-previews/<repo>.png` (1280×640). Upload it under the repo's Settings → General → Social preview. Regenerate with `python3 scripts/generate-social-previews.py social-previews`, then render each SVG to PNG with headless Chrome at 1280×640.

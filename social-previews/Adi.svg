@@ -1,0 +1,23 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="halo" cx="998.4000000000001" cy="-60" r="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B93FF" stop-opacity=".26"/><stop offset="1" stop-color="#8B93FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#F5F5F7"/><stop offset="1" stop-color="#A1A1A6"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#FFFFFF" stop-opacity=".16"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="#000000"/>
+  <rect width="1280" height="640" fill="url(#halo)"/>
+  <circle cx="102" cy="110" r="6" fill="#8B93FF"/>
+  <text x="120" y="117" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="20" letter-spacing="4" fill="#8E8E93">AI SECURITY WORKBENCH</text>
+  
+  <text x="90" y="300" font-family="'SF Pro Display','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="120" font-weight="700" letter-spacing="-5" fill="url(#ink)">Adi<tspan fill="#8B93FF">.</tspan></text>
+  <text y="382" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="500" letter-spacing="-.4" fill="#8E8E93"><tspan x="96" dy="0">Reasons about a target, runs real tools,</tspan><tspan x="96" dy="48">and validates findings with evidence.</tspan></text>
+  <rect x="96" y="530" width="1088" height="1" fill="url(#hair)"/>
+  <text x="96" y="578" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="20" letter-spacing="1.5" fill="#48484A">PYTHON · TUI · LOCAL LLMS · APPSEC</text>
+  <text x="1184" y="578" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="20" letter-spacing="1" fill="#8E8E93">github.com/alanqoudif</text>
+</svg>
