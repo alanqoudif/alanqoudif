@@ -1,0 +1,17 @@
+<svg width="1600" height="602" viewBox="0 0 1600 602" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Toolkit and principles">
+  <title>Toolkit</title>
+  <text x="0" y="40" font-family="'SF Pro Display','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" letter-spacing="-1.2" fill="#F5F5F7">Toolkit. <tspan font-weight="500" fill="#48484A">From model to product to production.</tspan></text>
+  <rect x="0" y="92" width="1600" height="1" fill="#FFFFFF" fill-opacity=".16"/>
+  <text x="0" y="133" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" fill="#F5F5F7">AI systems</text>
+  <text x="300" y="134" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" fill="#8E8E93">Multi-agent orchestration · RAG · tool use · memory · evals · sandboxes</text><rect x="0" y="164" width="1600" height="1" fill="#FFFFFF" fill-opacity=".16"/>
+  <text x="0" y="205" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" fill="#F5F5F7">Model serving</text>
+  <text x="300" y="206" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" fill="#8E8E93">Open models · vLLM · FP8 / NVFP4 · cloud GPUs · OpenAI-compatible APIs</text><rect x="0" y="236" width="1600" height="1" fill="#FFFFFF" fill-opacity=".16"/>
+  <text x="0" y="277" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" fill="#F5F5F7">Product</text>
+  <text x="300" y="278" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" fill="#8E8E93">TypeScript · React · Next.js · Expo · Swift · Tailwind</text><rect x="0" y="308" width="1600" height="1" fill="#FFFFFF" fill-opacity=".16"/>
+  <text x="0" y="349" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" fill="#F5F5F7">Platform</text>
+  <text x="300" y="350" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" fill="#8E8E93">Node.js · Python · Supabase · PostgreSQL · Docker · Linux · CI/CD</text><rect x="0" y="380" width="1600" height="1" fill="#FFFFFF" fill-opacity=".16"/>
+  <text x="0" y="421" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" fill="#F5F5F7">Security</text>
+  <text x="300" y="422" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" fill="#8E8E93">Auth · isolation · threat modeling · privacy · production controls</text>
+  <rect x="0" y="452" width="1600" height="1" fill="#FFFFFF" fill-opacity=".16"/>
+  <text x="800.0" y="552" text-anchor="middle" font-family="'SF Pro Display','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="600" letter-spacing="-.6" fill="#F5F5F7">Build what should exist. <tspan fill="#8E8E93">Ship what can be used.</tspan> <tspan fill="#48484A">Improve what reality exposes.</tspan></text>
+</svg>
