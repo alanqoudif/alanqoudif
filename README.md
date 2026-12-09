@@ -25,6 +25,10 @@
   <a href="https://github.com/alanqoudif/Omani-Legal-AI-Assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-legal-ai-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/repo-legal-ai-light.svg"><img alt="Omani Legal AI Assistant" src="./assets/repo-legal-ai-dark.svg" width="49%"></picture></a>
   <a href="https://github.com/alanqoudif/ExamMode"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-exammode-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/repo-exammode-light.svg"><img alt="ExamMode" src="./assets/repo-exammode-dark.svg" width="49%"></picture></a>
 </p>
+<p>
+  <a href="https://github.com/alanqoudif/Adi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-adi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/repo-adi-light.svg"><img alt="Adi" src="./assets/repo-adi-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/alanqoudif/SmartMap"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-smartmap-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/repo-smartmap-light.svg"><img alt="SmartMap" src="./assets/repo-smartmap-dark.svg" width="49%"></picture></a>
+</p>
 
 <p><sub>Nuqta and Mibyan are built as products — public repositories are selected tools and experiments.</sub></p>
 

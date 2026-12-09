@@ -143,7 +143,11 @@ REPOS = {
     "legal-ai": ("Omani Legal AI", ["Bilingual retrieval, summaries and comparison",
                                     "across Omani legal documents, with PDF output."], "Python · RAG · Arabic NLP"),
     "exammode": ("ExamMode", ["Multilingual practice exams — test yourself, review",
-                              "mistakes and track progress before the real one."], "TypeScript · Next.js"),
+                              "mistakes and track progress before the real one."], "TypeScript · React · Supabase"),
+    "adi": ("Adi", ["AI security workbench for the terminal — reasons",
+                    "about a target and validates findings with evidence."], "Python · TUI · Local LLMs"),
+    "smartmap": ("SmartMap", ["Interactive house-addressing map for Muscat,",
+                              "Oman — built on OpenStreetMap and Leaflet."], "React · TypeScript · Leaflet"),
 }
 
 
