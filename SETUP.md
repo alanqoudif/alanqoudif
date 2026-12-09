@@ -14,13 +14,14 @@ Copy these files to the root of the public profile repository `alanqoudif/alanqo
 README.md
 README.ar.md
 assets/
-  faisal-command-center-dark.svg
-  faisal-command-center-light.svg
-  execution-architecture-dark.svg
-  execution-architecture-light.svg
+  hero-dark.svg
+  hero-light.svg
+  building-dark.svg
+  building-light.svg
+.github/workflows/snake.yml
 ```
 
-The `*-preview.png` files are only local previews. They do not need to be uploaded.
+The SVGs are generated; the contribution snake is built by `snake.yml` into the `output` branch on every push and daily.
 
 ## 3. Set the public profile identity
 

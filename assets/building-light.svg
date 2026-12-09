@@ -1,0 +1,77 @@
+<svg width="1600" height="792" viewBox="0 0 1600 792" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Now building: Mibyan, Mibyan for Organizations, Mibyan Tender, open-model infrastructure">
+  <title>Now building — Mibyan by Nuqta Technologies</title>
+  <style>.breath{animation:breath 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes breath{0%,100%{transform:scale(1)}50%{transform:scale(1.4)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+  <defs>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#0C9E86"/><stop offset=".5" stop-color="#2D6BEA"/><stop offset="1" stop-color="#7444E0"/>
+    </linearGradient>
+  </defs>
+  <circle class="breath" cx="56" cy="62" r="7" fill="#0C9E86"/>
+  <text x="78" y="70" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="20" letter-spacing="4" fill="#0B0C10">NOW BUILDING</text>
+  <text x="1552" y="70" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="17" letter-spacing="2" fill="#8A8F9C">problem → context → tools → artifacts → approval → outcome</text>
+  
+  <g>
+    <rect x="48" y="120" width="740" height="300" rx="22" fill="#FFFFFF" stroke="#0B0C10" stroke-opacity="0.10"/>
+    <rect x="48" y="120" width="740" height="3" rx="1.5" fill="url(#acc)">
+      <animate attributeName="width" values="0;740;740" keyTimes="0;.35;1" dur="5s" begin="0.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0" keyTimes="0;.8;1" dur="5s" begin="0.0s" repeatCount="indefinite"/>
+    </rect>
+    <text x="88" y="182" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="16" letter-spacing="2" fill="url(#acc)">01</text>
+    <text x="132" y="184" font-family="'Inter','SF Pro Display',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="-.5" fill="#0B0C10">Mibyan</text>
+    <text x="748" y="183" text-anchor="end" font-family="'SF Arabic','Geeza Pro','Noto Kufi Arabic','Noto Naskh Arabic','Segoe UI',Tahoma,sans-serif" font-size="24" font-weight="600" fill="#8A8F9C">مبيان</text>
+    <text font-family="'Inter','SF Pro Display',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#4A4F5C">
+      <tspan x="88" y="240">Arabic-first multi-agent AI platform that moves</tspan>
+      <tspan x="88" y="272">from conversation to execution — research, files,</tspan>
+      <tspan x="88" y="304">decks, websites and connected workflows.</tspan>
+    </text>
+    <rect x="88" y="348" width="85" height="34" rx="17" fill="#0B0C10" fill-opacity="0.05" stroke="#0B0C10" stroke-opacity="0.10"/><text x="130" y="371" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#4A4F5C">agents</text><rect x="183" y="348" width="116" height="34" rx="17" fill="#0B0C10" fill-opacity="0.05" stroke="#0B0C10" stroke-opacity="0.10"/><text x="241" y="371" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#4A4F5C">arabic-ai</text><rect x="310" y="348" width="116" height="34" rx="17" fill="#0B0C10" fill-opacity="0.05" stroke="#0B0C10" stroke-opacity="0.10"/><text x="368" y="371" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#4A4F5C">execution</text>
+  </g>
+  <g>
+    <rect x="812" y="120" width="740" height="300" rx="22" fill="#FFFFFF" stroke="#0B0C10" stroke-opacity="0.10"/>
+    <rect x="812" y="120" width="740" height="3" rx="1.5" fill="url(#acc)">
+      <animate attributeName="width" values="0;740;740" keyTimes="0;.35;1" dur="5s" begin="0.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0" keyTimes="0;.8;1" dur="5s" begin="0.6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="852" y="182" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="16" letter-spacing="2" fill="url(#acc)">02</text>
+    <text x="896" y="184" font-family="'Inter','SF Pro Display',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="-.5" fill="#0B0C10">Mibyan for Organizations</text>
+    <text x="1512" y="183" text-anchor="end" font-family="'SF Arabic','Geeza Pro','Noto Kufi Arabic','Noto Naskh Arabic','Segoe UI',Tahoma,sans-serif" font-size="24" font-weight="600" fill="#8A8F9C">مبيان للمؤسسات</text>
+    <text font-family="'Inter','SF Pro Display',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#4A4F5C">
+      <tspan x="852" y="240">An agentic operating layer: persistent AI agents</tspan>
+      <tspan x="852" y="272">with roles, memory, tools, permissions, budgets</tspan>
+      <tspan x="852" y="304">and human approvals.</tspan>
+    </text>
+    <rect x="852" y="348" width="138" height="34" rx="17" fill="#0B0C10" fill-opacity="0.05" stroke="#0B0C10" stroke-opacity="0.10"/><text x="921" y="371" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#4A4F5C">multi-agent</text><rect x="1000" y="348" width="85" height="34" rx="17" fill="#0B0C10" fill-opacity="0.05" stroke="#0B0C10" stroke-opacity="0.10"/><text x="1042" y="371" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#4A4F5C">memory</text><rect x="1094" y="348" width="127" height="34" rx="17" fill="#0B0C10" fill-opacity="0.05" stroke="#0B0C10" stroke-opacity="0.10"/><text x="1158" y="371" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#4A4F5C">governance</text>
+  </g>
+  <g>
+    <rect x="48" y="444" width="740" height="300" rx="22" fill="#FFFFFF" stroke="#0B0C10" stroke-opacity="0.10"/>
+    <rect x="48" y="444" width="740" height="3" rx="1.5" fill="url(#acc)">
+      <animate attributeName="width" values="0;740;740" keyTimes="0;.35;1" dur="5s" begin="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0" keyTimes="0;.8;1" dur="5s" begin="1.2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="88" y="506" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="16" letter-spacing="2" fill="url(#acc)">03</text>
+    <text x="132" y="508" font-family="'Inter','SF Pro Display',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="-.5" fill="#0B0C10">Mibyan Tender</text>
+    <text x="748" y="507" text-anchor="end" font-family="'SF Arabic','Geeza Pro','Noto Kufi Arabic','Noto Naskh Arabic','Segoe UI',Tahoma,sans-serif" font-size="24" font-weight="600" fill="#8A8F9C">مبيان للمناقصات</text>
+    <text font-family="'Inter','SF Pro Display',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#4A4F5C">
+      <tspan x="88" y="564">Discovers relevant tenders, understands company</tspan>
+      <tspan x="88" y="596">context and generates detailed, submission-ready</tspan>
+      <tspan x="88" y="628">proposals end to end.</tspan>
+    </text>
+    <rect x="88" y="672" width="54" height="34" rx="17" fill="#0B0C10" fill-opacity="0.05" stroke="#0B0C10" stroke-opacity="0.10"/><text x="115" y="695" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#4A4F5C">rag</text><rect x="152" y="672" width="116" height="34" rx="17" fill="#0B0C10" fill-opacity="0.05" stroke="#0B0C10" stroke-opacity="0.10"/><text x="210" y="695" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#4A4F5C">documents</text><rect x="278" y="672" width="127" height="34" rx="17" fill="#0B0C10" fill-opacity="0.05" stroke="#0B0C10" stroke-opacity="0.10"/><text x="342" y="695" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#4A4F5C">automation</text>
+  </g>
+  <g>
+    <rect x="812" y="444" width="740" height="300" rx="22" fill="#FFFFFF" stroke="#0B0C10" stroke-opacity="0.10"/>
+    <rect x="812" y="444" width="740" height="3" rx="1.5" fill="url(#acc)">
+      <animate attributeName="width" values="0;740;740" keyTimes="0;.35;1" dur="5s" begin="1.7999999999999998s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0" keyTimes="0;.8;1" dur="5s" begin="1.7999999999999998s" repeatCount="indefinite"/>
+    </rect>
+    <text x="852" y="506" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="16" letter-spacing="2" fill="url(#acc)">04</text>
+    <text x="896" y="508" font-family="'Inter','SF Pro Display',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="-.5" fill="#0B0C10">Open-model infrastructure</text>
+    <text x="1512" y="507" text-anchor="end" font-family="'SF Arabic','Geeza Pro','Noto Kufi Arabic','Noto Naskh Arabic','Segoe UI',Tahoma,sans-serif" font-size="24" font-weight="600" fill="#8A8F9C">البنية التحتية</text>
+    <text font-family="'Inter','SF Pro Display',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#4A4F5C">
+      <tspan x="852" y="564">Production serving for Arabic AI products and APIs:</tspan>
+      <tspan x="852" y="596">open models, GPUs, long context, quantization and</tspan>
+      <tspan x="852" y="628">OpenAI-compatible interfaces.</tspan>
+    </text>
+    <rect x="852" y="672" width="64" height="34" rx="17" fill="#0B0C10" fill-opacity="0.05" stroke="#0B0C10" stroke-opacity="0.10"/><text x="884" y="695" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#4A4F5C">vllm</text><rect x="926" y="672" width="54" height="34" rx="17" fill="#0B0C10" fill-opacity="0.05" stroke="#0B0C10" stroke-opacity="0.10"/><text x="953" y="695" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#4A4F5C">gpu</text><rect x="990" y="672" width="138" height="34" rx="17" fill="#0B0C10" fill-opacity="0.05" stroke="#0B0C10" stroke-opacity="0.10"/><text x="1058" y="695" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#4A4F5C">fp8 / nvfp4</text>
+  </g>
+</svg>

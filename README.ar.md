@@ -1,103 +1,109 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/faisal-command-center-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/faisal-command-center-light.svg">
-  <img alt="فيصل العنقودي — باني منتجات وأنظمة ذكاء اصطناعي من سلطنة عُمان" src="./assets/faisal-command-center-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="فيصل العنقودي — باني منتجات ذكاء اصطناعي عُماني، الشريك المؤسس والرئيس التنفيذي لنقطة للتقنية" src="./assets/hero-dark.svg" width="100%">
 </picture>
-
-<h1 align="center">فيصل العنقودي | Faisal Al Anqoudi</h1>
-
-<p align="center" dir="rtl">
-  <strong>باني منتجات ذكاء اصطناعي عُماني · الشريك المؤسس والرئيس التنفيذي في نقطة للتقنية · مسقط، سلطنة عُمان</strong>
-</p>
-
-<p align="center" dir="rtl">
-  أبني أنظمة ذكاء اصطناعي عربية، ووكلاء مستقلين للمؤسسات، وأتمتة ذكية، وبنية تحتية للنماذج المفتوحة، ومنتجات تقنية آمنة قابلة للاستخدام الفعلي.
-</p>
 
 <p align="center">
-  <a href="https://mibyanai.com"><strong>مبيان ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://nuqtai.com"><strong>نقطة للتقنية ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://anqoudi.com"><strong>الموقع الشخصي ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:faisal@nuqtai.com"><strong>البريد ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="./README.md"><strong>English</strong></a>
+  <a href="https://anqoudi.com"><img alt="الموقع" src="https://img.shields.io/badge/anqoudi.com-0B0C10?style=for-the-badge&logo=googlechrome&logoColor=3DF2D0"></a>
+  <a href="https://mibyanai.com"><img alt="مبيان" src="https://img.shields.io/badge/مبيان-0B0C10?style=for-the-badge&logo=sparkfun&logoColor=6AA8FF"></a>
+  <a href="https://nuqtai.com"><img alt="نقطة للتقنية" src="https://img.shields.io/badge/نقطة_للتقنية-0B0C10?style=for-the-badge&logo=circle&logoColor=B07CFF"></a>
+  <a href="mailto:faisal@nuqtai.com"><img alt="البريد" src="https://img.shields.io/badge/faisal@nuqtai.com-0B0C10?style=for-the-badge&logo=maildotru&logoColor=white"></a>
+  <a href="./README.md"><img alt="English" src="https://img.shields.io/badge/English-0B0C10?style=for-the-badge"></a>
 </p>
 
----
+<br/>
 
-## 01 / الفكرة التي أبني عليها
+<div dir="rtl" align="center">
 
-> ### عملي يبدأ من المكان الذي ينتهي فيه البرومبت.
-> قيمة الذكاء الاصطناعي الحقيقية تظهر عندما يحافظ على السياق، ويستخدم الأدوات بأمان، وينتج ملفات ونتائج فعلية، ويستمر حتى يكتمل العمل.
+**عملي يبدأ من حيث ينتهي الـ prompt.**
 
-أنا **فيصل العنقودي**، مؤسس وباني منتجات ذكاء اصطناعي من **مسقط، سلطنة عُمان**. أعمل عند تقاطع **الذكاء الاصطناعي الوكيلي Agentic AI**، و**الذكاء الاصطناعي العربي**، و**أتمتة المؤسسات**، و**تشغيل النماذج المفتوحة**، و**هندسة المنتجات الآمنة**.
+<sub>أصمّم أنظمة ذكاء اصطناعي تحمل السياق عبر سير العمل، وتستخدم الأدوات بأمان، وتُنتج مخرجات حقيقية،<br/>وتبقى مسؤولة حتى تصل إلى نتيجة — عربية أولاً، مبنية في عُمان، ومصمّمة للعالم.</sub>
 
-لا أتعامل مع الذكاء الاصطناعي كنافذة محادثة فقط، بل كنظام تنفيذ متكامل:
+</div>
 
-```text
-مشكلة ← سياق ← تفكير ← أدوات ← ملفات ونتائج ← موافقة بشرية ← تنفيذ ← أثر قابل للقياس
-```
+<br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/execution-architecture-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/execution-architecture-light.svg">
-  <img alt="معمارية نظام ذكاء اصطناعي وكيلي من تصميم فيصل العنقودي" src="./assets/execution-architecture-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/building-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/building-light.svg">
+  <img alt="أعمل الآن على: مبيان، مبيان للمؤسسات، مبيان للمناقصات، والبنية التحتية للنماذج المفتوحة" src="./assets/building-dark.svg" width="100%">
 </picture>
 
-## 02 / الأنظمة التي أعمل عليها
+<div dir="rtl">
 
-### مبيان
+### ◆ مشاريع مفتوحة المصدر
 
-منصة ذكاء اصطناعي عربية متعددة الوكلاء تنتقل من المحادثة إلى التنفيذ في البحث، والتحليل، والكتابة، وصناعة الملفات، والعروض، والمواقع، وسير العمل المتصل بالأنظمة الحقيقية.
+<table dir="rtl">
+<tr>
+<td width="50%" valign="top">
 
-### مبيان للمؤسسات
+**[MacDoctor](https://github.com/alanqoudif/macdoctor)**
 
-طبقة تشغيل ذكية للمؤسسات يعمل داخلها وكلاء دائمون بذاكرة وأدوار وأدوات وصلاحيات وميزانيات وموافقات بشرية.
+ذكاء تخزين محلي لنظام macOS وتنظيف آمن لا يكسر بيئة التطوير.
 
-### مبيان تندر
+<sub>`Swift` · `SwiftUI` · `CLI`</sub>
 
-نظام متكامل للمناقصات يكتشف الفرص المناسبة، ويفهم سياق الشركة، ويجهز عروضاً تفصيلية جاهزة للتقديم.
+</td>
+<td width="50%" valign="top">
 
-### البنية التحتية للذكاء الاصطناعي
+**[SkillRewind](https://github.com/alanqoudif/SkillRewind)**
 
-تشغيل نماذج مفتوحة للمنتجات والواجهات البرمجية العربية مع التركيز على السرعة، والسياق الطويل، والتكميم، والموثوقية، والمراقبة، والتكلفة.
+مواصفة وبنية تحتية ناشئة لتعلّم دائم في وكلاء الذكاء الاصطناعي يمكن تتبّعه وإلغاؤه والتحقق منه.
 
-## 03 / مجالات التركيز
+<sub>`Python` · `agents` · `memory`</sub>
 
-- أنظمة الوكلاء المتعددين، واستخدام الأدوات، والذاكرة، والتخطيط، والتقييمات، والـ sandboxes.
-- منتجات ذكاء اصطناعي عربية وتجارب ثنائية اللغة موجهة لعُمان والخليج.
-- تشغيل النماذج المفتوحة عبر vLLM، والتكميم، وFP8/NVFP4، وبطاقات GPU، وواجهات متوافقة مع OpenAI.
-- هندسة منتجات آمنة تشمل العزل، والمصادقة، والخصوصية، والمراقبة، ونمذجة التهديدات.
-- بناء المنتجات من فهم المشكلة وحتى الإطلاق والتسعير والتوسع والتسليم للمؤسسات.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-## 04 / أعمال عامة مختارة
+**[المساعد القانوني العُماني](https://github.com/alanqoudif/Omani-Legal-AI-Assistant)**
 
-- **[MacDoctor](https://github.com/alanqoudif/macdoctor):** تطبيق محلي لنظام macOS لفهم التخزين والتنظيف الآمن مع حماية بيئات المطورين.
-- **[Omani Legal AI Assistant](https://github.com/alanqoudif/Omani-Legal-AI-Assistant):** مساعد ذكاء اصطناعي ثنائي اللغة للتعامل مع المستندات القانونية العُمانية.
-- **[SmartMap — عُنْوَنِي](https://github.com/alanqoudif/SmartMap):** نموذج خريطة تفاعلية للعنونة والمواقع في مسقط وسلطنة عُمان.
+استرجاع وتلخيص ومقارنة ثنائية اللغة للوثائق القانونية العُمانية مع إخراج PDF.
 
-## 05 / طريقة عملي
+<sub>`Python` · `RAG` · `Arabic NLP`</sub>
 
-```yaml
-فيصل_العنقودي:
-  الهوية: باني منتجات ذكاء اصطناعي عُماني
-  الدور: الشريك المؤسس والرئيس التنفيذي في نقطة للتقنية
-  الموقع: مسقط، سلطنة عُمان
-  المهمة: بناء أنظمة ذكاء اصطناعي عربية تفهم وتنسق وتنفذ
+</td>
+<td width="50%" valign="top">
 
-  دورة_العمل:
-    - اكتشاف المشكلة الحقيقية
-    - تحويل الغموض إلى نظام واضح
-    - إطلاق أصغر نسخة متكاملة
-    - قياس الواقع لا الافتراضات
-    - التحسين المستمر
-```
+**[ExamMode](https://github.com/alanqoudif/ExamMode)**
 
-<div align="center" dir="rtl">
-  <strong>ابنِ ما يجب أن يوجد. أطلق ما يمكن استخدامه. وحسّن ما يكشفه الواقع.</strong>
-  <br/><br/>
-  <sub>فيصل العنقودي · نقطة للتقنية · مبيان · مسقط، سلطنة عُمان</sub>
+منصة اختبارات تدريبية متعددة اللغات: اختبر نفسك، راجع أخطاءك، وتابع تقدّمك قبل الامتحان الحقيقي.
+
+<sub>`TypeScript` · `Next.js` · `edtech`</sub>
+
+</td>
+</tr>
+</table>
+
+<sub>نقطة ومبيان تُطوَّر كمنتجات — المستودعات العامة هنا أدوات وتجارب ودراسات حالة مختارة.</sub>
+
+### ◆ الأدوات
+
 </div>
+
+<p>
+  <img alt="التقنيات" src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,swift,python,nodejs,supabase,postgres,docker,linux,cloudflare,githubactions&perline=13&theme=dark">
+</p>
+
+<div dir="rtl">
+
+| | |
+|---|---|
+| **أنظمة الذكاء الاصطناعي** | تنسيق الوكلاء المتعددين · RAG · استخدام الأدوات · الذاكرة · التقييم · السياق الطويل |
+| **تشغيل النماذج** | النماذج المفتوحة · vLLM · تكميم FP8 / NVFP4 · معالجات GPU سحابية · واجهات متوافقة مع OpenAI |
+| **الأمان** | المصادقة · العزل · نمذجة التهديدات · الخصوصية · ضوابط الإنتاج |
+
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alanqoudif/alanqoudif/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alanqoudif/alanqoudif/output/snake.svg">
+  <img alt="رسم متحرك لسجل المساهمات" src="https://raw.githubusercontent.com/alanqoudif/alanqoudif/output/snake.svg" width="100%">
+</picture>
+
+<p align="center" dir="rtl">
+  <sub><b>ابنِ ما يجب أن يوجد. أطلق ما يمكن استخدامه. حسّن ما يكشفه الواقع.</b></sub><br/>
+  <sub>منفتح على الحديث حول الذكاء الاصطناعي العربي والوكلاء للمؤسسات، والبنية التحتية الخاصة، والشراكات في عُمان والخليج وخارجها.</sub>
+</p>
