@@ -97,12 +97,6 @@
 
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alanqoudif/alanqoudif/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alanqoudif/alanqoudif/output/snake.svg">
-  <img alt="رسم متحرك لسجل المساهمات" src="https://raw.githubusercontent.com/alanqoudif/alanqoudif/output/snake.svg" width="100%">
-</picture>
-
 <p align="center" dir="rtl">
   <sub><b>ابنِ ما يجب أن يوجد. أطلق ما يمكن استخدامه. حسّن ما يكشفه الواقع.</b></sub><br/>
   <sub>منفتح على الحديث حول الذكاء الاصطناعي العربي والوكلاء للمؤسسات، والبنية التحتية الخاصة، والشراكات في عُمان والخليج وخارجها.</sub>

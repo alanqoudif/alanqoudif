@@ -95,12 +95,6 @@ find_the_real_problem → reduce_it_to_a_system → ship_the_smallest_complete_v
 principles: [execution over theatre, arabic-first & global-grade, artifacts not answers, security is architecture]
 ```
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alanqoudif/alanqoudif/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alanqoudif/alanqoudif/output/snake.svg">
-  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/alanqoudif/alanqoudif/output/snake.svg" width="100%">
-</picture>
-
 <p align="center">
   <sub><b>Build what should exist. Ship what can be used. Improve what reality exposes.</b></sub><br/>
   <sub>Open to conversations on Arabic &amp; agentic AI for organizations, private AI infrastructure and partnerships across Oman, the GCC and beyond.</sub>
