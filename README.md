@@ -27,6 +27,7 @@
   <tr><td><b>Products</b></td><td>Mibyan · Mibyan Tender · Mibyan for Organizations</td></tr>
   <tr><td><b>Focus</b></td><td>Arabic-first agentic AI · enterprise automation · open-model infrastructure</td></tr>
   <tr><td><b>Based in</b></td><td>Muscat, Oman</td></tr>
+  <tr><td><b>Writing</b></td><td><a href="https://anqoudi.com/press/tawasul-al-shabab-10-faisal-al-anqoudi.pdf">"We Scroll the World With Our Thumbs"</a>, Tawasul Al-Shabab, issue 10 (Dec 2026), Ministry of Culture, Sports and Youth, Oman</td></tr>
   <tr><td><b>Website</b></td><td><a href="https://anqoudi.com">anqoudi.com</a></td></tr>
 </table>
 
