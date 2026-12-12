@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"><img alt="فيصل العنقودي — الشريك المؤسس والرئيس التنفيذي لنقطة للتقنية" src="./assets/hero-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"><img alt="فيصل العنقودي — شريك مؤسس وباني لنقطة للتقنية" src="./assets/hero-dark.svg" width="100%"></picture>
 
 <p align="center">
   <a href="https://anqoudi.com">anqoudi.com</a> &nbsp;·&nbsp; <a href="https://mibyanai.com">مبيان</a> &nbsp;·&nbsp; <a href="https://nuqtai.com">نقطة للتقنية</a> &nbsp;·&nbsp; <a href="mailto:faisal@nuqtai.com">البريد</a> &nbsp;·&nbsp; <a href="./README.md">English</a>
@@ -15,7 +15,7 @@
 
 <p dir="rtl">
   <b>فيصل العنقودي</b> (بالإنجليزية: Faisal Al Anqoudi) مطوّر منتجات ذكاء اصطناعي عُماني، مقيم في مسقط، سلطنة عُمان.
-  وهو الشريك المؤسس والرئيس التنفيذي لشركة <a href="https://nuqtai.com">نقطة للتقنية</a> (Nuqta Technologies)، حيث يبني
+  وهو شريك مؤسس وباني في شركة <a href="https://nuqtai.com">نقطة للتقنية</a> (Nuqta Technologies)، حيث يبني
   <a href="https://mibyanai.com">مبيان</a> — منصة ذكاء اصطناعي عربية أولاً متعددة الوكلاء، تنتقل من المحادثة إلى التنفيذ:
   البحث، والملفات، والعروض التقديمية، والمواقع، وسير العمل المتصلة. يركّز عمله على الذكاء الاصطناعي الوكيلي العربي،
   وأتمتة المؤسسات، والبنية التحتية للنماذج المفتوحة، لخدمة المؤسسات في عُمان والخليج وما بعدهما.
@@ -23,7 +23,7 @@
 
 <table dir="rtl">
   <tr><td><b>الاسم</b></td><td>فيصل العنقودي · Faisal Al Anqoudi</td></tr>
-  <tr><td><b>المنصب</b></td><td>الشريك المؤسس والرئيس التنفيذي، نقطة للتقنية</td></tr>
+  <tr><td><b>المنصب</b></td><td>شريك مؤسس وباني، نقطة للتقنية</td></tr>
   <tr><td><b>المنتجات</b></td><td>مبيان · مبيان للمناقصات · مبيان للمؤسسات</td></tr>
   <tr><td><b>مجال التركيز</b></td><td>الذكاء الاصطناعي الوكيلي العربي · أتمتة المؤسسات · البنية التحتية للنماذج المفتوحة</td></tr>
   <tr><td><b>المقر</b></td><td>مسقط، سلطنة عُمان</td></tr>

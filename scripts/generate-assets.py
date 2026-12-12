@@ -37,7 +37,7 @@ def defs(t, w, h):
 def hero(t):
     W, H = 1600, 640
     cx = W / 2
-    return f'''<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Faisal Al Anqoudi — Co-Founder &amp; CEO, Nuqta Technologies">
+    return f'''<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Faisal Al Anqoudi — Co-Founder &amp; Builder, Nuqta Technologies">
   <title>Faisal Al Anqoudi — فيصل العنقودي</title>
   <style>
     .dot{{animation:dot 3.2s ease-in-out infinite}}
@@ -70,9 +70,9 @@ def hero(t):
 
     <!-- pill -->
     <g>
-      <rect x="{cx-220}" y="140" width="440" height="44" rx="22" fill="{t["card"]}" stroke="url(#edge)"/>
-      <circle class="dot" cx="{cx-192}" cy="162" r="4.5" fill="{t["acc"]}"/>
-      <text x="{cx+6}" y="168" text-anchor="middle" font-family="{TEXT}" font-size="17" font-weight="500" fill="{t["ink2"]}">Co-Founder &amp; CEO, Nuqta Technologies</text>
+      <rect x="{cx-240}" y="140" width="480" height="44" rx="22" fill="{t["card"]}" stroke="url(#edge)"/>
+      <circle class="dot" cx="{cx-212}" cy="162" r="4.5" fill="{t["acc"]}"/>
+      <text x="{cx+6}" y="168" text-anchor="middle" font-family="{TEXT}" font-size="17" font-weight="500" fill="{t["ink2"]}">Co-Founder &amp; Builder, Nuqta Technologies</text>
     </g>
 
     <text x="{cx}" y="318" text-anchor="middle" font-family="{SANS}" font-size="124" font-weight="700" letter-spacing="-5" fill="url(#ink)">Faisal Al Anqoudi<tspan class="dot" fill="{t["acc"]}">.</tspan></text>

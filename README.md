@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"><img alt="Faisal Al Anqoudi — Co-Founder & CEO, Nuqta Technologies, Muscat, Oman" src="./assets/hero-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"><img alt="Faisal Al Anqoudi — Co-Founder & Builder, Nuqta Technologies, Muscat, Oman" src="./assets/hero-dark.svg" width="100%"></picture>
 
 <p align="center">
   <a href="https://anqoudi.com">anqoudi.com</a> &nbsp;·&nbsp; <a href="https://mibyanai.com">Mibyan</a> &nbsp;·&nbsp; <a href="https://nuqtai.com">Nuqta Technologies</a> &nbsp;·&nbsp; <a href="mailto:faisal@nuqtai.com">Email</a> &nbsp;·&nbsp; <a href="./README.ar.md">العربية</a>
@@ -15,7 +15,7 @@
 
 <p>
   <b>Faisal Al Anqoudi</b> (Arabic: فيصل العنقودي) is an Omani AI product builder based in Muscat, Oman.
-  He is the Co-Founder and CEO of <a href="https://nuqtai.com">Nuqta Technologies</a>, where he builds
+  He is a Co-Founder and builder at <a href="https://nuqtai.com">Nuqta Technologies</a>, where he builds
   <a href="https://mibyanai.com">Mibyan</a> — an Arabic-first multi-agent AI platform that moves from conversation
   to execution: research, files, decks, websites and connected workflows. His work focuses on Arabic-first agentic AI,
   enterprise automation and open-model infrastructure for organizations in Oman, the GCC and beyond.
@@ -23,7 +23,7 @@
 
 <table>
   <tr><td><b>Name</b></td><td>Faisal Al Anqoudi · فيصل العنقودي</td></tr>
-  <tr><td><b>Role</b></td><td>Co-Founder &amp; CEO, Nuqta Technologies</td></tr>
+  <tr><td><b>Role</b></td><td>Co-Founder &amp; Builder, Nuqta Technologies</td></tr>
   <tr><td><b>Products</b></td><td>Mibyan · Mibyan Tender · Mibyan for Organizations</td></tr>
   <tr><td><b>Focus</b></td><td>Arabic-first agentic AI · enterprise automation · open-model infrastructure</td></tr>
   <tr><td><b>Based in</b></td><td>Muscat, Oman</td></tr>

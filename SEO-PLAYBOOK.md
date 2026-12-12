@@ -8,11 +8,11 @@ Use the same identity everywhere: GitHub, anqoudi.com, LinkedIn, Nuqta, speaker 
 
 **English**
 
-> Faisal Al Anqoudi — Omani AI Product Builder and Co-Founder & CEO of Nuqta Technologies, building Arabic-first agentic AI systems from Muscat, Oman.
+> Faisal Al Anqoudi — Omani AI Product Builder and Co-Founder & Builder at Nuqta Technologies, building Arabic-first agentic AI systems from Muscat, Oman.
 
 **Arabic**
 
-> فيصل العنقودي — باني منتجات ذكاء اصطناعي عُماني والشريك المؤسس والرئيس التنفيذي في نقطة للتقنية، يبني أنظمة ذكاء اصطناعي عربية من مسقط، سلطنة عُمان.
+> فيصل العنقودي — باني منتجات ذكاء اصطناعي عُماني وشريك مؤسس وباني في نقطة للتقنية، يبني أنظمة ذكاء اصطناعي عربية من مسقط، سلطنة عُمان.
 
 Do not alternate randomly between "Nuqta AI", "Nuqta Technologies", "Founder", and "Co-Founder". Choose the legally and professionally accurate version, then use it consistently.
 

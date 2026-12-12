@@ -57,7 +57,7 @@ Muscat, Oman
 https://anqoudi.com
 ```
 
-Before publishing, confirm that `Co-Founder & CEO` is the exact professional title you want used everywhere. If the correct title is `Founder & CEO`, change it consistently in the README, website, LinkedIn, and event bios.
+The professional title used everywhere is `Co-Founder & Builder` (no "CEO"). Keep it consistent in the README, website, LinkedIn, and event bios.
 
 ## 4. Configure the profile repository
 
