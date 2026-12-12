@@ -1,0 +1,96 @@
+<svg width="1600" height="580" viewBox="0 0 1600 580" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub stats: 11,671 contributions in the last 12 months, 269 active days, 864 merged pull requests, 82 public repositories">
+  <title>By the numbers</title>
+  <defs><linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#000000" stop-opacity=".08"/><stop offset="1" stop-color="#000000" stop-opacity=".04"/>
+    </linearGradient>
+    <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FBFBFD"/><stop offset="1" stop-color="#F5F5F7"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#1D1D1F"/><stop offset="1" stop-color="#86868B"/>
+    </linearGradient></defs>
+  <style>.bar{transform-box:fill-box;transform-origin:bottom;animation:grow .9s cubic-bezier(.2,.8,.2,1) both}@keyframes grow{from{transform:scaleY(0)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+  <text x="0" y="40" font-family="'SF Pro Display','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" letter-spacing="-1.2" fill="#1D1D1F">By the numbers. <tspan font-weight="500" fill="#AEAEB2">Activity on GitHub.</tspan></text>
+  <rect x="0" y="92" width="1600" height="480" rx="28" fill="url(#fill)"/>
+  <rect x=".5" y="92.5" width="1599" height="479" rx="27.5" stroke="url(#edge)"/>
+  <text x="48" y="168" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="14" letter-spacing="3" fill="#5E6AD2">CONTRIBUTIONS</text>
+  <text x="48" y="242" font-family="'SF Pro Display','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="-2.4" fill="url(#ink)">11,671</text>
+  <text x="48" y="282" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#6E6E73">in the last 12 months</text>
+  <rect x="400" y="136" width="1" height="150" fill="#000000" fill-opacity=".08"/>
+  <text x="424" y="168" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="14" letter-spacing="3" fill="#5E6AD2">ACTIVE DAYS</text>
+  <text x="424" y="242" font-family="'SF Pro Display','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="-2.4" fill="url(#ink)">269</text>
+  <text x="424" y="282" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#6E6E73">of the last 365 shipped something</text>
+  <rect x="776" y="136" width="1" height="150" fill="#000000" fill-opacity=".08"/>
+  <text x="800" y="168" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="14" letter-spacing="3" fill="#5E6AD2">MERGED PRS</text>
+  <text x="800" y="242" font-family="'SF Pro Display','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="-2.4" fill="url(#ink)">864</text>
+  <text x="800" y="282" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#6E6E73">pull requests, all time</text>
+  <rect x="1152" y="136" width="1" height="150" fill="#000000" fill-opacity=".08"/>
+  <text x="1176" y="168" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="14" letter-spacing="3" fill="#5E6AD2">PUBLIC REPOS</text>
+  <text x="1176" y="242" font-family="'SF Pro Display','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="-2.4" fill="url(#ink)">82</text>
+  <text x="1176" y="282" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#6E6E73">open source since 2019</text>
+  <text x="48" y="330" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="13" letter-spacing="3" fill="#AEAEB2">WEEKLY ACTIVITY · 12 MONTHS</text>
+  <rect class="bar" style="animation-delay:0ms" x="50.0" y="449.0" width="24.4" height="3.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.27"/>
+  <rect class="bar" style="animation-delay:14ms" x="78.4" y="445.3" width="24.4" height="6.7" rx="2.5" fill="#5E6AD2" fill-opacity="0.30"/>
+  <rect class="bar" style="animation-delay:28ms" x="106.8" y="449.0" width="24.4" height="3.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.26"/>
+  <rect class="bar" style="animation-delay:42ms" x="135.1" y="449.0" width="24.4" height="3.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.27"/>
+  <rect class="bar" style="animation-delay:56ms" x="163.5" y="449.0" width="24.4" height="3.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.27"/>
+  <rect class="bar" style="animation-delay:70ms" x="191.9" y="445.7" width="24.4" height="6.3" rx="2.5" fill="#5E6AD2" fill-opacity="0.30"/>
+  <rect class="bar" style="animation-delay:84ms" x="220.3" y="446.3" width="24.4" height="5.7" rx="2.5" fill="#5E6AD2" fill-opacity="0.29"/>
+  <rect class="bar" style="animation-delay:98ms" x="248.6" y="449.0" width="24.4" height="3.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.27"/>
+  <rect class="bar" style="animation-delay:112ms" x="277.0" y="446.6" width="24.4" height="5.4" rx="2.5" fill="#5E6AD2" fill-opacity="0.29"/>
+  <rect class="bar" style="animation-delay:126ms" x="305.4" y="449.0" width="24.4" height="3.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.26"/>
+  <rect class="bar" style="animation-delay:140ms" x="333.8" y="449.0" width="24.4" height="3.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.25"/>
+  <rect class="bar" style="animation-delay:154ms" x="362.2" y="449.0" width="24.4" height="3.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.25"/>
+  <rect class="bar" style="animation-delay:168ms" x="390.5" y="449.0" width="24.4" height="3.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.26"/>
+  <rect class="bar" style="animation-delay:182ms" x="418.9" y="440.4" width="24.4" height="11.6" rx="2.5" fill="#5E6AD2" fill-opacity="0.34"/>
+  <rect class="bar" style="animation-delay:196ms" x="447.3" y="444.2" width="24.4" height="7.8" rx="2.5" fill="#5E6AD2" fill-opacity="0.31"/>
+  <rect class="bar" style="animation-delay:210ms" x="475.7" y="449.0" width="24.4" height="3.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.25"/>
+  <rect class="bar" style="animation-delay:224ms" x="504.0" y="449.0" width="24.4" height="3.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.25"/>
+  <rect class="bar" style="animation-delay:238ms" x="532.4" y="449.0" width="24.4" height="3.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.25"/>
+  <rect class="bar" style="animation-delay:252ms" x="560.8" y="449.0" width="24.4" height="3.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.26"/>
+  <rect class="bar" style="animation-delay:266ms" x="589.2" y="449.0" width="24.4" height="3.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.27"/>
+  <rect class="bar" style="animation-delay:280ms" x="617.5" y="405.5" width="24.4" height="46.5" rx="2.5" fill="#5E6AD2" fill-opacity="0.61"/>
+  <rect class="bar" style="animation-delay:294ms" x="645.9" y="405.0" width="24.4" height="47.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.62"/>
+  <rect class="bar" style="animation-delay:308ms" x="674.3" y="446.2" width="24.4" height="5.8" rx="2.5" fill="#5E6AD2" fill-opacity="0.30"/>
+  <rect class="bar" style="animation-delay:322ms" x="702.7" y="411.7" width="24.4" height="40.3" rx="2.5" fill="#5E6AD2" fill-opacity="0.57"/>
+  <rect class="bar" style="animation-delay:336ms" x="731.1" y="422.2" width="24.4" height="29.8" rx="2.5" fill="#5E6AD2" fill-opacity="0.48"/>
+  <rect class="bar" style="animation-delay:350ms" x="759.4" y="356.0" width="24.4" height="96.0" rx="2.5" fill="#5E6AD2" fill-opacity="1.00"/>
+  <rect class="bar" style="animation-delay:364ms" x="787.8" y="375.5" width="24.4" height="76.5" rx="2.5" fill="#5E6AD2" fill-opacity="0.85"/>
+  <rect class="bar" style="animation-delay:378ms" x="816.2" y="411.5" width="24.4" height="40.5" rx="2.5" fill="#5E6AD2" fill-opacity="0.57"/>
+  <rect class="bar" style="animation-delay:392ms" x="844.6" y="419.1" width="24.4" height="32.9" rx="2.5" fill="#5E6AD2" fill-opacity="0.51"/>
+  <rect class="bar" style="animation-delay:406ms" x="872.9" y="442.2" width="24.4" height="9.8" rx="2.5" fill="#5E6AD2" fill-opacity="0.33"/>
+  <rect class="bar" style="animation-delay:420ms" x="901.3" y="444.3" width="24.4" height="7.7" rx="2.5" fill="#5E6AD2" fill-opacity="0.31"/>
+  <rect class="bar" style="animation-delay:434ms" x="929.7" y="438.5" width="24.4" height="13.5" rx="2.5" fill="#5E6AD2" fill-opacity="0.36"/>
+  <rect class="bar" style="animation-delay:448ms" x="958.1" y="444.6" width="24.4" height="7.4" rx="2.5" fill="#5E6AD2" fill-opacity="0.31"/>
+  <rect class="bar" style="animation-delay:462ms" x="986.5" y="425.3" width="24.4" height="26.7" rx="2.5" fill="#5E6AD2" fill-opacity="0.46"/>
+  <rect class="bar" style="animation-delay:476ms" x="1014.8" y="442.3" width="24.4" height="9.7" rx="2.5" fill="#5E6AD2" fill-opacity="0.33"/>
+  <rect class="bar" style="animation-delay:490ms" x="1043.2" y="434.7" width="24.4" height="17.3" rx="2.5" fill="#5E6AD2" fill-opacity="0.39"/>
+  <rect class="bar" style="animation-delay:504ms" x="1071.6" y="415.8" width="24.4" height="36.2" rx="2.5" fill="#5E6AD2" fill-opacity="0.53"/>
+  <rect class="bar" style="animation-delay:518ms" x="1100.0" y="442.0" width="24.4" height="10.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.33"/>
+  <rect class="bar" style="animation-delay:532ms" x="1128.3" y="449.0" width="24.4" height="3.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.27"/>
+  <rect class="bar" style="animation-delay:546ms" x="1156.7" y="449.0" width="24.4" height="3.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.26"/>
+  <rect class="bar" style="animation-delay:560ms" x="1185.1" y="446.0" width="24.4" height="6.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.30"/>
+  <rect class="bar" style="animation-delay:574ms" x="1213.5" y="446.1" width="24.4" height="5.9" rx="2.5" fill="#5E6AD2" fill-opacity="0.30"/>
+  <rect class="bar" style="animation-delay:588ms" x="1241.8" y="438.6" width="24.4" height="13.4" rx="2.5" fill="#5E6AD2" fill-opacity="0.35"/>
+  <rect class="bar" style="animation-delay:602ms" x="1270.2" y="437.5" width="24.4" height="14.5" rx="2.5" fill="#5E6AD2" fill-opacity="0.36"/>
+  <rect class="bar" style="animation-delay:616ms" x="1298.6" y="434.3" width="24.4" height="17.7" rx="2.5" fill="#5E6AD2" fill-opacity="0.39"/>
+  <rect class="bar" style="animation-delay:630ms" x="1327.0" y="427.7" width="24.4" height="24.3" rx="2.5" fill="#5E6AD2" fill-opacity="0.44"/>
+  <rect class="bar" style="animation-delay:644ms" x="1355.4" y="435.1" width="24.4" height="16.9" rx="2.5" fill="#5E6AD2" fill-opacity="0.38"/>
+  <rect class="bar" style="animation-delay:658ms" x="1383.7" y="417.9" width="24.4" height="34.1" rx="2.5" fill="#5E6AD2" fill-opacity="0.52"/>
+  <rect class="bar" style="animation-delay:672ms" x="1412.1" y="403.2" width="24.4" height="48.8" rx="2.5" fill="#5E6AD2" fill-opacity="0.63"/>
+  <rect class="bar" style="animation-delay:686ms" x="1440.5" y="447.7" width="24.4" height="4.3" rx="2.5" fill="#5E6AD2" fill-opacity="0.28"/>
+  <rect class="bar" style="animation-delay:700ms" x="1468.9" y="445.6" width="24.4" height="6.4" rx="2.5" fill="#5E6AD2" fill-opacity="0.30"/>
+  <rect class="bar" style="animation-delay:714ms" x="1497.2" y="435.0" width="24.4" height="17.0" rx="2.5" fill="#5E6AD2" fill-opacity="0.38"/>
+  <rect class="bar" style="animation-delay:728ms" x="1525.6" y="423.4" width="24.4" height="28.6" rx="2.5" fill="#5E6AD2" fill-opacity="0.47"/>
+  <rect x="48" y="458" width="1504" height="1" fill="#000000" fill-opacity=".08"/>
+  <text x="48" y="518" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="13" letter-spacing="3" fill="#AEAEB2">ACHIEVEMENTS</text>
+  <rect x="216" y="492" width="241" height="36" rx="18" fill="#000000" fill-opacity=".04" stroke="#000000" stroke-opacity=".08"/>
+  <text x="336" y="517" text-anchor="middle" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#3A3A3C">Pair Extraordinaire ×4</text>
+  <rect x="469" y="492" width="156" height="36" rx="18" fill="#000000" fill-opacity=".04" stroke="#000000" stroke-opacity=".08"/>
+  <text x="547" y="517" text-anchor="middle" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#3A3A3C">Pull Shark ×3</text>
+  <rect x="637" y="492" width="119" height="36" rx="18" fill="#000000" fill-opacity=".04" stroke="#000000" stroke-opacity=".08"/>
+  <text x="696" y="517" text-anchor="middle" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#3A3A3C">Quickdraw</text>
+  <rect x="768" y="492" width="72" height="36" rx="18" fill="#000000" fill-opacity=".04" stroke="#000000" stroke-opacity=".08"/>
+  <text x="803" y="517" text-anchor="middle" font-family="'SF Pro Text','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#3A3A3C">YOLO</text>
+  <text x="1552" y="518" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="13" letter-spacing="2" fill="#AEAEB2">UPDATED 12 DEC 2026</text>
+</svg>

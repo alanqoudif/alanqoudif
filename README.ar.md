@@ -56,6 +56,10 @@
 
 <br/>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"><img alt="بالأرقام: المساهمات خلال آخر 12 شهراً، والأيام النشطة، وطلبات الدمج المقبولة، والمستودعات العامة، والنشاط الأسبوعي، وإنجازات GitHub" src="./assets/stats-dark.svg" width="100%"></picture>
+
+<br/>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/toolkit-light.svg"><img alt="Toolkit: AI systems, model serving, product, platform, security" src="./assets/toolkit-dark.svg" width="100%"></picture>
 
 <p align="center" dir="rtl"><sub>منفتح على الحديث حول الذكاء الاصطناعي العربي والوكلاء للمؤسسات، والبنية التحتية الخاصة، والشراكات في عُمان والخليج وخارجها.</sub></p>

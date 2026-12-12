@@ -1,4 +1,5 @@
 """Premium (Apple / Linear-style minimal) profile SVGs, dark + light."""
+import json
 import sys
 from pathlib import Path
 
@@ -196,10 +197,66 @@ def stack(t):
 '''
 
 
+def stats(t, d):
+    W, TOP, CH, PAD = 1600, 92, 480, 48
+    H = TOP + CH + 8
+    tiles = [
+        ("CONTRIBUTIONS", f'{d["contributions"]:,}', "in the last 12 months"),
+        ("ACTIVE DAYS", f'{d["active_days"]}', "of the last 365 shipped something"),
+        ("MERGED PRS", f'{d["merged_prs"]:,}', "pull requests, all time"),
+        ("PUBLIC REPOS", f'{d["public_repos"]}', f'open source since {d["since"]}'),
+    ]
+    colw = (W - 2 * PAD) / 4
+    out = []
+    for i, (label, value, cap) in enumerate(tiles):
+        x = PAD + i * colw
+        if i:
+            out.append(f'<rect x="{x - 24:.0f}" y="{TOP+44}" width="1" height="150" fill="{t["edge"]}" fill-opacity="{t["edge_hi"]}"/>')
+        out.append(f'''<text x="{x:.0f}" y="{TOP+76}" font-family="{MONO}" font-size="14" letter-spacing="3" fill="{t["acc"]}">{label}</text>
+  <text x="{x:.0f}" y="{TOP+150}" font-family="{SANS}" font-size="64" font-weight="700" letter-spacing="-2.4" fill="url(#ink)">{value}</text>
+  <text x="{x:.0f}" y="{TOP+190}" font-family="{TEXT}" font-size="20" fill="{t["sub"]}">{cap}</text>''')
+    # weekly activity bars
+    weeks = d["weekly"]
+    top_, base, cw = max(weeks) or 1, TOP + 360, W - 2 * PAD
+    bw = cw / len(weeks)
+    out.append(f'<text x="{PAD}" y="{TOP+238}" font-family="{MONO}" font-size="13" letter-spacing="3" fill="{t["faint"]}">WEEKLY ACTIVITY · 12 MONTHS</text>')
+    for i, v in enumerate(weeks):
+        h = max(3, 96 * v / top_)
+        op = 0.25 + 0.75 * (v / top_)
+        out.append(f'<rect class="bar" style="animation-delay:{i*14}ms" x="{PAD + i*bw + 2:.1f}" y="{base - h:.1f}" width="{bw - 4:.1f}" height="{h:.1f}" rx="2.5" fill="{t["acc"]}" fill-opacity="{op:.2f}"/>')
+    out.append(f'<rect x="{PAD}" y="{base + 6}" width="{cw:.0f}" height="1" fill="{t["edge"]}" fill-opacity="{t["edge_hi"]}"/>')
+    # achievements
+    ay, x = TOP + 420, PAD
+    out.append(f'<text x="{x}" y="{ay+6}" font-family="{MONO}" font-size="13" letter-spacing="3" fill="{t["faint"]}">ACHIEVEMENTS</text>')
+    x += 168
+    for a in d["achievements"]:
+        label = a["name"] + (f" ×{a['tier']}" if a["tier"] > 1 else "")
+        w = 34 + len(label) * 9.4
+        out.append(f'''<rect x="{x:.0f}" y="{ay-20}" width="{w:.0f}" height="36" rx="18" fill="{t["edge"]}" fill-opacity="{t["edge_lo"]}" stroke="{t["edge"]}" stroke-opacity="{t["edge_hi"]}"/>
+  <text x="{x + w/2:.0f}" y="{ay+5}" text-anchor="middle" font-family="{TEXT}" font-size="17" font-weight="500" fill="{t["ink2"]}">{label}</text>''')
+        x += w + 12
+    upd = __import__("datetime").date.fromisoformat(d["updated"]).strftime("%-d %b %Y").upper()
+    out.append(f'<text x="{W-PAD}" y="{ay+6}" text-anchor="end" font-family="{MONO}" font-size="13" letter-spacing="2" fill="{t["faint"]}">UPDATED {upd}</text>')
+    aria = (f'GitHub stats: {d["contributions"]:,} contributions in the last 12 months, {d["active_days"]} active days, '
+            f'{d["merged_prs"]:,} merged pull requests, {d["public_repos"]} public repositories')
+    return f'''<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{aria}">
+  <title>By the numbers</title>
+  <defs>{defs(t, W, H)}</defs>
+  <style>.bar{{transform-box:fill-box;transform-origin:bottom;animation:grow .9s cubic-bezier(.2,.8,.2,1) both}}@keyframes grow{{from{{transform:scaleY(0)}}}}{REDUCE}</style>
+  <text x="0" y="40" font-family="{SANS}" font-size="38" font-weight="700" letter-spacing="-1.2" fill="{t["ink"]}">By the numbers. <tspan font-weight="500" fill="{t["faint"]}">Activity on GitHub.</tspan></text>
+  <rect x="0" y="{TOP}" width="{W}" height="{CH}" rx="28" fill="url(#fill)"/>
+  <rect x=".5" y="{TOP+.5}" width="{W-1}" height="{CH-1}" rx="27.5" stroke="url(#edge)"/>
+  {"\n  ".join(out)}
+</svg>
+'''
+
+
 for mode, t in T.items():
     (OUT / f"hero-{mode}.svg").write_text(hero(t))
     (OUT / f"building-{mode}.svg").write_text(bento(t))
     (OUT / f"toolkit-{mode}.svg").write_text(stack(t))
     for slug, (name, lines, st) in REPOS.items():
         (OUT / f"repo-{slug}-{mode}.svg").write_text(repo(t, name, lines, st))
+    if (OUT / "stats.json").exists():
+        (OUT / f"stats-{mode}.svg").write_text(stats(t, json.loads((OUT / "stats.json").read_text())))
 print("ok")

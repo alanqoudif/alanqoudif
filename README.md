@@ -56,6 +56,10 @@
 
 <br/>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"><img alt="By the numbers: contributions in the last 12 months, active days, merged pull requests, public repositories, weekly activity and GitHub achievements" src="./assets/stats-dark.svg" width="100%"></picture>
+
+<br/>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/toolkit-light.svg"><img alt="Toolkit: AI systems, model serving, product, platform, security" src="./assets/toolkit-dark.svg" width="100%"></picture>
 
 <p align="center"><sub>Open to conversations on Arabic &amp; agentic AI for organizations, private AI infrastructure and partnerships across Oman, the GCC and beyond.</sub></p>
