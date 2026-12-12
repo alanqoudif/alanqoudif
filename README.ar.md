@@ -11,6 +11,27 @@
 
 <br/>
 
+<h3 dir="rtl">نبذة</h3>
+
+<p dir="rtl">
+  <b>فيصل العنقودي</b> (بالإنجليزية: Faisal Al Anqoudi) مطوّر منتجات ذكاء اصطناعي عُماني، مقيم في مسقط، سلطنة عُمان.
+  وهو الشريك المؤسس والرئيس التنفيذي لشركة <a href="https://nuqtai.com">نقطة للتقنية</a> (Nuqta Technologies)، حيث يبني
+  <a href="https://mibyanai.com">مبيان</a> — منصة ذكاء اصطناعي عربية أولاً متعددة الوكلاء، تنتقل من المحادثة إلى التنفيذ:
+  البحث، والملفات، والعروض التقديمية، والمواقع، وسير العمل المتصلة. يركّز عمله على الذكاء الاصطناعي الوكيلي العربي،
+  وأتمتة المؤسسات، والبنية التحتية للنماذج المفتوحة، لخدمة المؤسسات في عُمان والخليج وما بعدهما.
+</p>
+
+<table dir="rtl">
+  <tr><td><b>الاسم</b></td><td>فيصل العنقودي · Faisal Al Anqoudi</td></tr>
+  <tr><td><b>المنصب</b></td><td>الشريك المؤسس والرئيس التنفيذي، نقطة للتقنية</td></tr>
+  <tr><td><b>المنتجات</b></td><td>مبيان · مبيان للمناقصات · مبيان للمؤسسات</td></tr>
+  <tr><td><b>مجال التركيز</b></td><td>الذكاء الاصطناعي الوكيلي العربي · أتمتة المؤسسات · البنية التحتية للنماذج المفتوحة</td></tr>
+  <tr><td><b>المقر</b></td><td>مسقط، سلطنة عُمان</td></tr>
+  <tr><td><b>الموقع</b></td><td><a href="https://anqoudi.com">anqoudi.com</a></td></tr>
+</table>
+
+<br/>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/building-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/building-light.svg"><img alt="Now building: Mibyan, Mibyan Tender, Mibyan for Organizations, open-model serving" src="./assets/building-dark.svg" width="100%"></picture>
 
 <br/>

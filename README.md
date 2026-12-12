@@ -11,6 +11,27 @@
 
 <br/>
 
+<h3>About</h3>
+
+<p>
+  <b>Faisal Al Anqoudi</b> (Arabic: فيصل العنقودي) is an Omani AI product builder based in Muscat, Oman.
+  He is the Co-Founder and CEO of <a href="https://nuqtai.com">Nuqta Technologies</a>, where he builds
+  <a href="https://mibyanai.com">Mibyan</a> — an Arabic-first multi-agent AI platform that moves from conversation
+  to execution: research, files, decks, websites and connected workflows. His work focuses on Arabic-first agentic AI,
+  enterprise automation and open-model infrastructure for organizations in Oman, the GCC and beyond.
+</p>
+
+<table>
+  <tr><td><b>Name</b></td><td>Faisal Al Anqoudi · فيصل العنقودي</td></tr>
+  <tr><td><b>Role</b></td><td>Co-Founder &amp; CEO, Nuqta Technologies</td></tr>
+  <tr><td><b>Products</b></td><td>Mibyan · Mibyan Tender · Mibyan for Organizations</td></tr>
+  <tr><td><b>Focus</b></td><td>Arabic-first agentic AI · enterprise automation · open-model infrastructure</td></tr>
+  <tr><td><b>Based in</b></td><td>Muscat, Oman</td></tr>
+  <tr><td><b>Website</b></td><td><a href="https://anqoudi.com">anqoudi.com</a></td></tr>
+</table>
+
+<br/>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/building-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/building-light.svg"><img alt="Now building: Mibyan, Mibyan Tender, Mibyan for Organizations, open-model serving" src="./assets/building-dark.svg" width="100%"></picture>
 
 <br/>
